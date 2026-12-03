@@ -1,0 +1,4 @@
+ticket_id,summary,owner,status,due_date,dependencies
+PROJ-101,Auth API v2 Migration,Alex,In Progress,2026-12-10,None
+PROJ-102,Mobile Checkout UI Integration,Priya,In Progress,2026-12-12,PROJ-101
+PROJ-105,Export Billing CSV,Marcus,To Do,2026-12-15,None

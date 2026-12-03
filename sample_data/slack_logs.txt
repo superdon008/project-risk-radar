@@ -1,0 +1,2 @@
+[2026-12-01 10:15] Alex: Heads up, the Auth API v2 sandbox is throwing rate-limit errors. Won't have endpoints ready until Dec 14 at the earliest.
+[2026-12-01 10:22] Priya: Got it, I'll pause wiring up the Mobile Checkout screens until your endpoints are live.
